@@ -10,6 +10,10 @@ Projeto de portfólio feito sem nenhuma dependência npm: backend em Node.js pur
 ![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
 
+![Visão geral do KEEPER: contagem por estado, empréstimos atrasados e chamados abertos](docs/img/visao-geral.webp)
+
+![Inventário do KEEPER com busca, filtros e estado de cada equipamento](docs/img/inventario.webp)
+
 ## Por que existe
 
 Planilhas não dizem quem está com qual notebook, o que está atrasado nem o histórico de cada máquina. O KEEPER responde isso em poucos cliques. Foi feito para um único administrador de TI: quem pega o equipamento emprestado não tem conta, recebe só o termo impresso.
@@ -85,7 +89,7 @@ auth.js       senha (scrypt), token de sessão, limite de tentativas
 backup.js     backup (VACUUM INTO), rotação, backup diário
 public/       index.html, app.css, app.js, spring.js (molas), qr.js (gerador de QR)
 test/         node --test: api, auth, backup, qr, http
-docs/         PLANO.md (decisões), SEGURANCA.md (modelo de ameaças)
+docs/         SEGURANCA.md (modelo de ameaças)
 ```
 
 ## Documentação
